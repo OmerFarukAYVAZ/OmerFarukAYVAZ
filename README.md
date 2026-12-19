@@ -150,11 +150,10 @@ Python-based system that automatically sends and deploys generated APIs to web h
 
   </li>
 
-  <li>
 
-    Website:
+Website:
 
-      [My Website.](https://omerfarukayvaz.com.tr)
+[My Website.](https://omerfarukayvaz.com.tr)
 
-  </li>
+
 </ul>
